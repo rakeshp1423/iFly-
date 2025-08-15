@@ -7,7 +7,7 @@ import LoginPage from "./pages/Login";
 import MainLayout from "./layouts/MainLayout"; // Import the new layout
 import HomePage from "./pages/HomePage"; // Import HomePage if needed
 import SignupPage from "./pages/Signup"; // Import SignupPage if needed
-
+import TrackFlightPage from "./pages/Trackflights";
 const App = () => {
   return (
     <Router>
@@ -22,6 +22,7 @@ const App = () => {
         <Route path="/login" element={<LoginPage />} />
         <Route path="/signup" element={<SignupPage />} />
         <Route path="/home" element={<HomePage />} />
+        <Route path="/track-flight" element={<TrackFlightPage />} />
         {/* HomePage with its own Navbar */}
       </Routes>
     </Router>
